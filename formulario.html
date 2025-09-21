@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>My Melody - Productos</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script src="js/formulario.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="formulario.html">Productos</a>
+      <a href="api.html">API</a>
+    </nav>
+  </header>
+
+  <section class="hero hero-form">
+    <h2>Agregar Productos 🎀</h2>
+  </section>
+
+  <div class="contenedor-formulario">
+    <form id="formulario-producto">
+      <img id="preview-imagen" src="recursos/default.png" alt="Vista previa">
+      <input type="file" id="imagen" accept="image/*" onchange="previewImage(event)">
+      <input type="text" id="nombre" placeholder="Nombre del producto" required>
+      <textarea id="descripcion" placeholder="Descripción" required></textarea>
+      <input type="number" id="precio" placeholder="Precio" required>
+      <button type="button" onclick="agregarProducto()">Agregar Producto</button>
+    </form>
+  </div>
+
+  <div id="productos-container" class="grid-container"></div>
+</body>
+</html>
